@@ -1,5 +1,7 @@
 # restockcheck-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yangjwlove-dev-restockcheck-mcp-ab4ab6de/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yangjwlove-dev-restockcheck-mcp-ab4ab6de)
+
 [![RestockCheck Public Telemetry MCP server](https://glama.ai/mcp/servers/yangjwlove-dev/restockcheck-mcp/badges/card.svg)](https://glama.ai/mcp/servers/yangjwlove-dev/restockcheck-mcp)
 
 A lightweight, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server exposing public Apple Store pickup availability, restock summaries, and CC BY 4.0 service reliability telemetry from [RestockCheck](https://restockcheck.com).
